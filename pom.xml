@@ -22,7 +22,10 @@
 		<module>role-module</module>
 		<module>user-module</module>
 		<module>auth-module</module>
+<<<<<<< HEAD
 		<module>contrats-module</module>
+=======
+>>>>>>> c3141da5dfc679c7685f0256306a43a8ba7baec4
 	</modules>
 
 	<build>

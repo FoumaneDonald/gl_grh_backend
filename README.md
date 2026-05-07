@@ -84,4 +84,7 @@ If a new module like `conges-module` is added and `auth-module` depends on it, y
 - Use feature branches for different modules
 - Avoid editing shared configuration files unless necessary
 - If you add new endpoints, document them in `README.md`
+<<<<<<< HEAD
 ecris en francais
+=======
+>>>>>>> c3141da5dfc679c7685f0256306a43a8ba7baec4
